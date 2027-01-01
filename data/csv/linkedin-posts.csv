@@ -1,4 +1,82 @@
 urn,type,status,published_at_utc,post_url,title,excerpt,text,image_url,impressions,reactions,comments,reposts,stats_captured_at
+7543855883223756800,post,PUBLISHED,2026-12-30T01:50:00.625Z,https://www.linkedin.com/feed/update/urn:li:activity:7543855883223756800/,"Narayana Health spent $100 million on its EMR platform, then shared it for free","Dr. Devi Prasad Shetty, the heart surgeon who founded Narayana Health, talks about the decision to open source their EMR in a wonderful conversation on the Culture Calls YouTube…","Narayana Health (Narayana Hrudayalaya) Spent $100 Million Building Their EMR Digital Platform. Then They Decided to Share It for Free.
+
+Dr. Devi Prasad Shetty, the heart surgeon who founded Narayana Health, talks about the decision to open source their EMR in a wonderful conversation on the Culture Calls YouTube channel.
+
+▶️ Watch the interview: https://lnkd.in/gwgHNXhu
+(The open source part starts around 35:36.)
+
+Dr. Shetty says his team does 16% of all heart surgeries in India. They use a digital platform that took more than 22 years to build.
+
+I had not seen any public announcement about this until I watched the interview. When I searched for it, I found very little beyond a GitHub repo and the Daiva Health website. This is a real hidden gem, and more people should know about it.
+
+It is called Athma CE, the community edition of the Athma platform. Daiva Health released it in April 2026 under the Apache 2.0 license. It covers clinical records, billing and insurance, patient engagement, and diagnostics and plugins to extend the feature sets. I explored the demo and was amazed by its features.
+
+Credit to Sajith Chandran, founder of Daiva Health, Senior Vice President of Technology at Narayana Health and the architect of Athma, for opening this up to hospitals and clinics of any size.
+
+Dr. Shetty says 80% of the world's hospitals still have no basic electronic medical record. If you know one of them, send them this.
+
+🌐 Daiva Health: https://daiva.health/
+💻 Athma CE: https://lnkd.in/gf-Wg7Uq
+Online Demo: https://lnkd.in/g8-sYVkD",,42564,228,7,16,2027-01-01
+7542043997163286528,post,PUBLISHED,2026-12-25T01:50:13.325Z,https://www.linkedin.com/feed/update/urn:li:activity:7542043997163286528/,"Merry Christmas, and thank you for reading","Thank you for reading, commenting and sharing your thoughts with me this year. I hope you get some good rest and happy time with your loved ones. #MerryChristmas","Thank you for reading, commenting and sharing your thoughts with me this year. I hope you get some good rest and happy time with your loved ones.
+
+#MerryChristmas",,259,9,0,0,2027-01-01
+7542011653391945728,post,PUBLISHED,2026-12-24T23:41:41.969Z,https://www.linkedin.com/feed/update/urn:li:activity:7542011653391945728/,My personal website now runs on EmDash,"EmDash is an open source CMS built on Astro from Cloudflare. It gives you a typed schema, a polished admin, and an MCP server so both humans and AI agents can manage your content.…","My personal website now runs on EmDash, and I no longer need a code release to change it.
+
+EmDash is an open source CMS built on Astro from Cloudflare. It gives you a typed schema, a polished admin, and an MCP server so both humans and AI agents can manage your content.
+
+Before this, every change meant editing code, building the site and releasing it. I had automated that with CI/CD , so it worked, but even a small text change went through the whole pipeline.
+
+Now I manage the site from a web admin panel. Changes that used to need code, a build and a release, I make there.
+
+Why EmDash? It feels like WordPress for people and agents. WordPress has been around for two decades, and its core features are still what most sites need. EmDash brings those features into the AI and agentic era, where software agents can work with the site too. I think the framework is very good.
+
+The stack under it is SQLite through Cloudflare D1 for the data, R2 storage for files, and Astro for the site itself. Cloudflare Workers is the compute that runs the site. My site was already built in Astro, so the migration was smooth. An AI agent did the migration for me.
+
+The old website is https://lnkd.in/eSJ2XkG9
+The new test address is https://senthilsweb.com
+
+EmDash: https://emdashcms.com/
+
+#EmDash #Cloudflare #WordPress #AgenticAI #WebDevelopment",,848,6,0,0,2027-01-01
+7539907779952685056,post,PUBLISHED,2026-12-19T04:21:39.453Z,https://www.linkedin.com/feed/update/urn:li:activity:7539907779952685056/,"Agentic automation with Claude Duet: one small use case, but real benefit",Tonight my Frontier flight from Atlanta to Newark got delayed. Delay is one thing. The real headache is gate change and time change at the last minute. Most of the time the…,"Agentic automation with Claude Duet. One small use case, but real benefit.
+
+Tonight my Frontier flight from Atlanta to Newark got delayed. Delay is one thing. The real headache is gate change and time change at the last minute. Most of the time the Frontier app does not update quickly or send the details on time. So I end up checking again and again at the gate.
+
+This time I did not check. I sent one message from my phone to Claude Duet:
+
+""Check flight 4602 Frontier from Atlanta to Newark EWR. Delayed time, gate change etc. Check this continuous until it departs and send me a push notification every 10 mins.""
+
+That's all.
+
+What the agent did:
+- Checked the live status every 10 minutes, from the airline site and FlightAware
+- Sent me a small status card in the Claude app and as a picture text
+- Caught each change in departure time (10:49, then 10:52, then 11:20 PM)
+- After I boarded, it started tracking the arrival and gate at Newark
+
+Next step for me: the same update goes to my family also, so they can plan the pickup at Newark without checking online or calling me again and again.
+
+Small thing, but this is where agents are useful. Not only demos. Daily life.
+
+#ClaudeDuet #AgenticAI #AIAgents #PracticalAI",,562,9,0,0,2027-01-01
+7532916487884435457,post,PUBLISHED,2026-11-29T21:20:45.532Z,https://www.linkedin.com/feed/update/urn:li:activity:7532916487884435457/,The value of Quality Engineers is rising as AI writes more code,"In my own work, people good with LLMs/steering LLMs no longer hand-code, and building speed has gone up many times (the ""10x'r"", meaning faster than before). But releasing to…","The value of Quality Engineers is rising as AI writes more code.
+
+In my own work, people good with LLMs/steering LLMs no longer hand-code, and building speed has gone up many times (the ""10x'r"", meaning faster than before).
+
+But releasing to production still takes time. LLM output is non-deterministic, and that makes testing harder. Quality Engineering is now critical.
+
+To my QA friends: this is a great time for you. LLMs now do most of the scripting and test automation. Your value moves to:
+
+• Test fundamentals: test design, edge cases, test data, evaluation
+• Observability: OpenTelemetry (OTLP), logs, traces, metrics
+• Quality metrics, chaos testing (deliberately breaking parts of a system to see how it copes), reliability and stability
+• AI-based quality metrics, which measure how well AI-built software behaves
+
+Good QA engineers will decide whether AI-built software is ready for production.
+
+#QualityEngineering #SoftwareTesting #AI",,557,6,1,0,2027-01-01
 7531944920459300864,post,PUBLISHED,2026-11-27T05:00:05.807Z,https://www.linkedin.com/feed/update/urn:li:activity:7531944920459300864/,"Happy Black Friday. My gift to the community this year is CardPress, an agentic…","AI writing copilot that takes a post from draft to publish or schedule. Why I built it: every LinkedIn post I made meant a card in one tool, text in another, a paste into…","Happy Black Friday. My gift to the community this year is CardPress, an agentic AI writing copilot that takes a post from draft to publish or schedule.
 
 Why I built it: every LinkedIn post I made meant a card in one tool, text in another, a paste into LinkedIn, and a hope that it looked right. I wanted one place for all of it, on my own server.
@@ -13,14 +91,14 @@ Agent code: https://lnkd.in/epc3MQx8
 
 Read the full article at https://lnkd.in/eqR2ZT-n
 
-#OpenSource #SelfHosted #BlackFriday #CardPress #LinkedIn",,290,6,0,0,2026-11-29
+#OpenSource #SelfHosted #BlackFriday #CardPress #LinkedIn",,437,8,0,0,2027-01-01
 7531759960968581120,post,PUBLISHED,2026-11-26T16:45:08.028Z,https://www.linkedin.com/feed/update/urn:li:activity:7531759960968581120/,Happy Thanksgiving to you all,Thank you to everyone in my network who read my articles and posts. Wishing you and your family a good day. #HappyThanksgiving #ThankfulForYou #GivingThanks,"Happy Thanksgiving to you all.
 
 Thank you to everyone in my network who read my articles and posts.
 
 Wishing you and your family a good day.
 
-#HappyThanksgiving #ThankfulForYou #GivingThanks",,593,23,0,0,2026-11-29
+#HappyThanksgiving #ThankfulForYou #GivingThanks",,720,26,6,0,2027-01-01
 7531152661962825728,post,PUBLISHED,2026-11-25T00:31:56.662Z,https://www.linkedin.com/feed/update/urn:li:activity:7531152661962825728/,Something new and agentic from my kitchen,"CardPress. This post itself went out from it, my first test, without opening LinkedIn. The problem was mine. Every LinkedIn post meant a social card in one tool, text in another,…","Something new and agentic from my kitchen: CardPress. This post itself went out from it, my first test, without opening LinkedIn.
 
 The problem was mine. Every LinkedIn post meant a social card in one tool, text in another, a paste into LinkedIn, and a hope that the preview looked right. Nothing saved where I control it.
@@ -41,7 +119,7 @@ See it: https://cardpress.fly.dev/ (sign-up is closed there; the demo on the pag
 
 Code and docs: https://lnkd.in/ewWrrcKD
 
-#OpenSource #AgenticAI #SocialMedia #SelfHosted",,289,7,0,0,2026-11-29
+#OpenSource #AgenticAI #SocialMedia #SelfHosted",,312,8,0,0,2027-01-01
 7522785062656872449,post,PUBLISHED,2026-11-01T22:22:05.525Z,https://www.linkedin.com/feed/update/urn:li:activity:7522785062656872449/,"We keep saying ""one person plus agents"" can do the work of a team","This week I saw a real example, and it has a name. A mentor sent me an article and asked if I had heard of ""Pipeline-in-a-Person."" I had not, so I read up. The term comes from the…","We keep saying ""one person plus agents"" can do the work of a team. This week I saw a real example, and it has a name.
 
 A mentor sent me an article and asked if I had heard of ""Pipeline-in-a-Person."" I had not, so I read up.
@@ -54,7 +132,7 @@ Thanks to my mentor for sending this my way.
 
 Read more: https://lnkd.in/et7d8my5
 
-#AgenticAI #AI #DrugDiscovery #Anthropic #Lifescience #ClinicalTrial",https://media.licdn.com/dms/image/v2/D4E22AQHZ1A3f34iVMw/feedshare-shrink_1280/B4EaGZNJkgGwAM-/0/1793571723886?e=1797465600&v=beta&t=XpcxyYKJXWp0HKSTuSKFzsHg65y8xavOtCTmLtoJLSk,316,2,0,0,2026-11-29
+#AgenticAI #AI #DrugDiscovery #Anthropic #Lifescience #ClinicalTrial",https://media.licdn.com/dms/image/v2/D4E22AQHZ1A3f34iVMw/feedshare-shrink_1280/B4EaGZNJkgGwAM-/0/1793571723886?e=1797465600&v=beta&t=XpcxyYKJXWp0HKSTuSKFzsHg65y8xavOtCTmLtoJLSk,322,2,0,0,2027-01-01
 7520265443165671424,post,PUBLISHED,2026-10-25T23:30:01.426Z,https://www.linkedin.com/feed/update/urn:li:activity:7520265443165671424/,"An AI function for SQL, one row at a time: the answers come back as new columns","In January 2025 I put an LLM inside a SQL editor. The answer was text. This is the implementation on top of the Pyodide foundation: the function, the working code and the demo.","In January 2025 I put an LLM inside a SQL editor. MotherDuck's prompt() function inspired it, and it worked. The answer was text.
 
 In the last few weeks, since Jev from TypeSafe AI was released, I have used it for a few small jobs. It is a model that writes no text and answers typed questions with a score or a pick from a list.
@@ -77,7 +155,7 @@ The details are in the RefCard attached: the architecture on page 1, the vocabul
 👉 Source: https://lnkd.in/eG6jcVS3
 👉 Where it started: https://lnkd.in/e7JTWGWd
 
-#AdaptiveDataGovOps #DataGovernance #SQL #DuckDB #TypeSafeAI #Jev #SystemOne",,289,4,0,0,2026-11-29
+#AdaptiveDataGovOps #DataGovernance #SQL #DuckDB #TypeSafeAI #Jev #SystemOne",,296,4,0,0,2027-01-01
 7520252759909072896,post,PUBLISHED,2026-10-25T22:39:37.502Z,https://www.linkedin.com/feed/update/urn:li:activity:7520252759909072896/,"Python in the browser, with Pyodide: the foundation for AI in SQL","I wanted to show AI in SQL, using Jev. For that I needed Python running next to DuckDB, in a place anyone can open without installing anything. Pyodide gave me that.","I wanted to show AI in SQL, using Jev. For that I needed Python running next to DuckDB, in a place anyone can open without installing anything. Pyodide gave me that.
 
 Pyodide is Python compiled to WebAssembly, so it runs inside the web browser. This post is the foundation: what runs in the web browser, and why each piece is there. The detailed post on the AI function itself is on the way.
