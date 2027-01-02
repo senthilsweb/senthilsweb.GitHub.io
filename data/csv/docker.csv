@@ -19,6 +19,6 @@ zyno-gmail-reader,dockerhub,docker.io/senthilsweb/zyno.gmail-reader,Bot that rea
 zybots-docx,dockerhub,docker.io/senthilsweb/zybots-docx,Python microservice generating documents from DOCX templates.,latest,1366,2022-12-14,https://github.com/senthilsweb/zybots,"Legacy,Python"
 templrjs,dockerhub,docker.io/senthilsweb/templrjs,TemplrJS full-stack edge framework.,latest,1377,2023-08-29,https://github.com/senthilsweb/templrjs,"Legacy,Framework"
 krakend,dockerhub,docker.io/senthilsweb/krakend,KrakenD API gateway build.,latest,851,2021-11-27,https://github.com/senthilsweb/krakend,"Legacy,Gateway"
-gotrue,dockerhub,docker.io/senthilsweb/gotrue,Supabase GoTrue JWT auth server build.,latest,895,2021-11-15,https://github.com/senthilsweb/gotrue,"Legacy,Auth"
+gotrue,dockerhub,docker.io/senthilsweb/gotrue,Supabase GoTrue JWT auth server build.,latest,900,2021-11-15,https://github.com/senthilsweb/gotrue,"Legacy,Auth"
 notifier,dockerhub,docker.io/senthilsweb/notifier,Multipurpose notification library (mail/text/Slack/push/Telegram).,latest,1210,2021-11-05,https://github.com/senthilsweb/notifier,"Legacy,Go"
 cheers2019,dockerhub,docker.io/senthilsweb/cheers2019,Docker birthday demo.,latest,116,2019-07-24,https://github.com/senthilsweb,"Legacy,Demo"
